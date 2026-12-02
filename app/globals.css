@@ -3,94 +3,36 @@
 }
 
 body {
-  font-family: 'Segoe UI', sans-serif;
   margin: 0;
-  padding: 0;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  color: white;
+  min-height: 100vh;
+  background: #8b7cf6;
+  font-family: sans-serif;
 }
 
 .square {
   background: white;
   border: none;
   border-radius: 12px;
-  float: left;
-  font-size: 42px;
-  font-weight: 900;
-  line-height: 80px;
-  height: 80px;
-  width: 80px;
-  margin: 4px;
-  padding: 0;
-  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  width: 90px;
+  height: 90px;
   cursor: pointer;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
-.square:hover {
-  transform: scale(1.05);
-  background: #f0f0ff;
-}
-
-.square.x {
-  color: #ff4757;
-}
-
-.square.o {
-  color: #2e86de;
-}
-
-.board-row:after {
-  clear: both;
-  content: '';
-  display: table;
+.board-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
 }
 
 .status {
-  margin-bottom: 20px;
-  font-size: 28px;
-  font-weight: 800;
-  text-align: center;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
-}
-
-.game {
-  display: flex;
-  flex-direction: row;
-  background: rgba(255,255,255,0.15);
-  padding: 30px;
-  border-radius: 20px;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
-}
-
-.game-info {
-  margin-left: 30px;
-}
-
-.game-info ol {
-  list-style: none;
-  padding: 0;
-}
-
-.game-info button {
-  background: white;
-  border: none;
-  padding: 8px 14px;
-  margin: 4px 0;
-  border-radius: 20px;
-  cursor: pointer;
-  font-weight: 600;
-  width: 100%;
-  transition: all 0.2s;
-}
-
-.game-info button:hover {
-  background: #ffd700;
-  transform: scale(1.05);
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
 }
